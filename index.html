@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<body>
+
+    <!-- Animated Moving Clouds Background -->
+    <div class="sky" aria-hidden="true">
+        <div class="cloud cloud-1"></div>
+        <div class="cloud cloud-2"></div>
+        <div class="cloud cloud-3"></div>
+        <div class="cloud cloud-4"></div>
+    </div>
+
+    <main class="calculator" aria-label="Calculator">
+        <div class="calc-header">
+            <span class="calc-title">Calculator</span>
+            <div class="header-actions">
+                <button type="button" class="toggle-btn" id="sciToggle" onclick="toggleScientific()" aria-expanded="false">
+                    Scientific
+                </button>
+                <button type="button" class="toggle-btn" id="histToggle" onclick="toggleHistory()" aria-expanded="false">
+                    History
+                </button>
+            </div>
+        </div>
+
+        <!-- Collapsible History Panel -->
+        <section class="history-panel" id="historyPanel" hidden>
+            <div class="history-top">
+                <span>Calculation History</span>
+                <button type="button" class="clear-hist-btn" onclick="clearHistory()">Clear</button>
+            </div>
+            <ul class="history-list" id="historyList">
+                <li class="history-empty">No calculations yet</li>
+            </ul>
+        </section>
+
+        <!-- Display -->
+        <div class="display-wrapper">
+            <span class="angle-indicator" id="angleIndicator">DEG</span>
+            <input type="text" id="display" value="0" readonly aria-label="Calculator display">
+        </div>
+
+        <!-- Collapsible Scientific Symbols Panel -->
+        <section class="sci-panel" id="sciPanel" hidden>
+            <button type="button" class="btn btn-op btn-sci" id="invBtn" onclick="toggleInverse()">INV</button>
+            <button type="button" class="btn btn-op btn-sci" id="degBtn" onclick="toggleAngleMode()">DEG °</button>
+            <button type="button" class="btn btn-op btn-sci" id="sinBtn" onclick="appendFunc('sin')">sin</button>
+            <button type="button" class="btn btn-op btn-sci" id="cosBtn" onclick="appendFunc('cos')">cos</button>
+            <button type="button" class="btn btn-op btn-sci" id="tanBtn" onclick="appendFunc('tan')">tan</button>
+
+            <button type="button" class="btn btn-op btn-sci" onclick="appendValue('√(')">√</button>
+            <button type="button" class="btn btn-op btn-sci" onclick="appendValue('π')">π</button>
+            <button type="button" class="btn btn-op btn-sci" onclick="appendValue('e')">e</button>
+            <button type="button" class="btn btn-op btn-sci" id="lnBtn" onclick="appendFunc('ln')">ln</button>
+            <button type="button" class="btn btn-op btn-sci" id="logBtn" onclick="appendFunc('log')">log</button>
+
+            <button type="button" class="btn btn-op btn-sci" onclick="appendValue('(')">(</button>
+            <button type="button" class="btn btn-op btn-sci" onclick="appendValue(')')">)</button>
+            <button type="button" class="btn btn-op btn-sci" onclick="appendValue('%')">%</button>
+            <button type="button" class="btn btn-op btn-sci" onclick="appendValue('≠')">≠</button>
+            <button type="button" class="btn btn-op btn-sci" onclick="appendValue('°')">°</button>
+        </section>
+
+        <!-- Main 4-Column Keypad -->
+        <div class="buttons">
+            <button type="button" class="btn btn-action" onclick="clearDisplay()">C</button>
+            <button type="button" class="btn btn-action" onclick="deleteNumber()">DEL</button>
+            <button type="button" class="btn btn-op" onclick="appendValue('/')">÷</button>
+            <button type="button" class="btn btn-op" onclick="appendValue('*')">×</button>
+
+            <button type="button" class="btn" onclick="appendValue('7')">7</button>
+            <button type="button" class="btn" onclick="appendValue('8')">8</button>
+            <button type="button" class="btn" onclick="appendValue('9')">9</button>
+            <button type="button" class="btn btn-op" onclick="appendValue('-')">−</button>
+
+            <button type="button" class="btn" onclick="appendValue('4')">4</button>
+            <button type="button" class="btn" onclick="appendValue('5')">5</button>
+            <button type="button" class="btn" onclick="appendValue('6')">6</button>
+            <button type="button" class="btn btn-op" onclick="appendValue('+')">+</button>
+
+            <button type="button" class="btn" onclick="appendValue('1')">1</button>
+            <button type="button" class="btn" onclick="appendValue('2')">2</button>
+            <button type="button" class="btn" onclick="appendValue('3')">3</button>
+            <button type="button" class="btn btn-equal" onclick="calculate()">=</button>
+
+            <button type="button" class="btn btn-zero" onclick="appendValue('0')">0</button>
+            <button type="button" class="btn" onclick="appendValue('.')">.</button>
+        </div>
+        <div class="calc-header">
+            <div class="header-actions">
+    
+            </div>
+        </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
