@@ -1,12 +1,60 @@
-# CodeAlpha_Calculator
+# CodeAlpha Frontend Development Internship – Calculator
 
-Responsive Easy Calculator web app built with HTML, CSS, and JavaScript for the CodeAlpha Frontend Development internship.
+This repository contains the Calculator project completed during my **CodeAlpha Frontend Development Internship**.
 
-## Features
-- Light-blue theme with collapsible scientific functions
-- Calculation history
-- 3D mode and animated cloud background
-- Right-click rotation
+## Internship Details
 
-## Live Demo
-- GitHub Pages: https://ivarshith29-nani.github.io/CodeAlpha_Calculator/
+- **Organization:** CodeAlpha
+- **Domain:** Frontend Development
+- **Task:** Calculator
+- **GitHub:** https://github.com/ivarshith29-nani
+- **Live Demo:** https://ivarshith29-nani.github.io/CodeAlpha_Calculator/
+
+## Repository Structure
+
+CodeAlpha_Calculator/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+
+#Project Overview
+
+Objectives
+
+* Build a clean, responsive calculator using HTML, CSS, and JavaScript
+* Support basic arithmetic and scientific calculations
+* Store and display calculation history
+* Add interactive 3D visual effects and animations
+
+Features
+
+* Light-blue responsive interface
+* Collapsible scientific functions drawer
+* Calculation history panel
+* 3D mode
+* Animated cloud background
+* Right-click rotation
+  
+Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript
+
+Tools Used
+
+* VS Code
+* Git
+* GitHub
+* GitHub Desktop
+* GitHub Pages
+  
+Author
+
+Inapakuthika Sai Sri Varshith
+
+* GitHub: https://github.com/ivarshith29-nani
+
+⭐ Thank you for visiting this repository.
