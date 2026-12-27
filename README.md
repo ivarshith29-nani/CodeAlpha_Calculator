@@ -19,16 +19,16 @@ CodeAlpha_Calculator/
 └── README.md
 ```
 
-##Project Overview
+## Project Overview
 
-#Objectives
+## Objectives
 
 * Build a clean, responsive calculator using HTML, CSS, and JavaScript
 * Support basic arithmetic and scientific calculations
 * Store and display calculation history
 * Add interactive 3D visual effects and animations
 
-#Features
+## Features
 
 * Light-blue responsive interface
 * Collapsible scientific functions drawer
@@ -37,13 +37,13 @@ CodeAlpha_Calculator/
 * Animated cloud background
 * Right-click rotation
   
-#Technologies Used
+## Technologies Used
 
 * HTML5
 * CSS3
 * JavaScript
 
-#Tools Used
+## Tools Used
 
 * VS Code
 * Git
@@ -51,7 +51,7 @@ CodeAlpha_Calculator/
 * GitHub Desktop
 * GitHub Pages
   
-#Author
+## Author
 
 Inapakuthika Sai Sri Varshith
 
