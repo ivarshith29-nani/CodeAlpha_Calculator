@@ -11,15 +11,15 @@ This repository contains the Calculator project completed during my **CodeAlpha 
 - **Live Demo:** https://ivarshith29-nani.github.io/CodeAlpha_Calculator/
 
 ## Repository Structure
-
+```text
 CodeAlpha_Calculator/
-│
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
+```
 
-#Project Overview
+##Project Overview
 
 Objectives
 
