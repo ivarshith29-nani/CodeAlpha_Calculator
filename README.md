@@ -55,6 +55,6 @@ Author
 
 Inapakuthika Sai Sri Varshith
 
-* GitHub: https://github.com/ivarshith29-nani
+GitHub: https://github.com/ivarshith29-nani
 
 ⭐ Thank you for visiting this repository.
