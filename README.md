@@ -2,7 +2,7 @@
 
 This repository contains the Calculator project completed during my **CodeAlpha Frontend Development Internship**.
 
-# Internship Details
+## Internship Details
 
 - **Organization:** CodeAlpha
 - **Domain:** Frontend Development
